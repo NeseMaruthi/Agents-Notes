@@ -9,11 +9,11 @@ install python in VS code extensions
 
 **If virtual environment not working Try this method**
 >> Use CMD (easiest)
->> Press Windows + R.
->> Type cmd and press Enter.
->> Run these commands:
-cd /d "C:\Users\MSFTB\Downloads\Agent Project"
+* Press Windows + R.
+* Type cmd and press Enter.
+* Run these commands:
 
+cd /d "C:\Users\MSFTB\Downloads\Agent Project"
 agent_env\Scripts\activate.bat
 
 # Create a project folder, open it in VS Code, then run:
