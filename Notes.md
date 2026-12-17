@@ -1,12 +1,8 @@
-Bro, if you want to become a GenAI Engineer / Agentic AI Developer, I recommend learning AI agent development practically, starting from basic Python tool calling and progressing to multi-agent systems.
-
-Since you already have intermediate Python knowledge and have started learning RAG, LLMs, embeddings, LangChain and vector databases, you can move directly into agent development after a quick foundation revision.
+### AI Agents Notes
 
 ### 1\. Complete roadmap to learn AI agent development
 
 - Phase 1 – AI Agent Fundamentals
-
-    Foundation
 
     - What is an AI agent?
 
@@ -108,8 +104,6 @@ Since you already have intermediate Python knowledge and have started learning R
 
 ### 2\. Technologies you need to learn
 
-These are the technologies I recommend prioritizing.
-
 | Technology | Purpose | Priority |
 | --- | --- | --- |
 | Python | Agent development | Essential |
@@ -121,8 +115,6 @@ These are the technologies I recommend prioritizing.
 | FastAPI | Backend development | High |
 | Streamlit | User interface | Medium |
 | Docker | Deployment | Medium |
-
-Also explore alternatives such as CrewAI and AutoGen after understanding the fundamentals. Don't try to learn every framework simultaneously.
 
 ### 3\. Build these 6 projects in order
 
@@ -236,28 +228,6 @@ If you dedicate four hours daily:
 | Week 4 | RAG agents + memory + MCP |
 | Week 5 | Multi-agent systems |
 | Week 6 | Build and deploy an end-to-end project |
-
-### 5\. Software to install
-
-For your development environment:
-
-- Python 3.11+
-
-- VS Code
-
-- Jupyter Notebook / Google Colab
-
-- Git and GitHub
-
-- Postman
-
-- Docker Desktop
-
-- Streamlit
-
-- FastAPI
-
-You can start developing in Google Colab without installing everything immediately.
 
 ### 6\. Best documentation and courses
 
