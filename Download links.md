@@ -23,10 +23,19 @@ python -m venv agent_env
 .\\agent_env\\Scripts\\Activate.ps1
 # Windows Command Prompt:
 agent_env\\Scripts\\activate
+
 python -m pip install --upgrade pip
-pip install langchain langgraph langchain-openai
-pip install langchain-community chromadb
-pip install crewai
-pip install fastapi uvicorn streamlit
-pip install python-dotenv requests pydantic
-pip install langsmith
+
+python -m pip install langchain langgraph langchain-openai
+
+python -m pip install langchain-community chromadb
+
+python -m pip install crewai
+
+python -m pip install fastapi uvicorn streamlit
+
+python -m pip install python-dotenv requests pydantic
+
+python -m pip install langsmith
+
+python -m pip install fastapi uvicorn streamlit
