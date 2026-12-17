@@ -1,0 +1,13 @@
+langchain
+langgraph
+langchain-openai
+langchain-community
+chromadb
+crewai
+fastapi
+uvicorn
+streamlit
+python-dotenv
+requests
+pydantic
+langsmith
