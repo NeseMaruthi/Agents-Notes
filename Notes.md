@@ -4,123 +4,123 @@ Since you already have intermediate Python knowledge and have started learning R
 
 ### 1\. Complete roadmap to learn AI agent development
 
-* Phase 1 – AI Agent Fundamentals
+- Phase 1 – AI Agent Fundamentals
 
     Foundation
 
-    * What is an AI agent?
+    - What is an AI agent?
 
-    * AI agent vs LLM vs RAG
+    - AI agent vs LLM vs RAG
 
-    * Agent architecture
+    - Agent architecture
 
-    * Reasoning and decision-making
+    - Reasoning and decision-making
 
-    * Tools and function calling
+    - Tools and function calling
 
-    * Memory and context management
+    - Memory and context management
 
-* Phase 2 – LLM Integration
+- Phase 2 – LLM Integration
 
-    * OpenAI API
+    - OpenAI API
 
-    * Chat completion / Responses API concepts
+    - Chat completion / Responses API concepts
 
-    * System and user prompts
+    - System and user prompts
 
-    * Temperature and token limits
+    - Temperature and token limits
 
-    * Structured output (JSON)
+    - Structured output (JSON)
 
-    * Function calling
+    - Function calling
 
-    * Tool calling
+    - Tool calling
 
-* Phase 3 – LangChain
+- Phase 3 – LangChain
 
     Hands-on
 
-    * Chat models
+    - Chat models
 
-    * Prompt templates
+    - Prompt templates
 
-    * Output parsers
+    - Output parsers
 
-    * Tools
+    - Tools
 
-    * Tool calling agents
+    - Tool calling agents
 
-    * Agent execution
+    - Agent execution
 
-    * Memory management
+    - Memory management
 
-* Phase 4 – LangGraph
+- Phase 4 – LangGraph
 
     Important
 
-    * Graph architecture
+    - Graph architecture
 
-    * Nodes and edges
+    - Nodes and edges
 
-    * State management
+    - State management
 
-    * Conditional edges
+    - Conditional edges
 
-    * Cycles and loops
+    - Cycles and loops
 
-    * Checkpointing
+    - Checkpointing
 
-    * Human-in-the-loop
+    - Human-in-the-loop
 
-    * Multi-agent workflows
+    - Multi-agent workflows
 
-* Phase 5 – Advanced Agent Development
+- Phase 5 – Advanced Agent Development
 
-    * Multi-agent architecture
+    - Multi-agent architecture
 
-    * Supervisor agents
+    - Supervisor agents
 
-    * Planner and executor agents
+    - Planner and executor agents
 
-    * Agent collaboration
+    - Agent collaboration
 
-    * MCP (Model Context Protocol)
+    - MCP (Model Context Protocol)
 
-    * Agent memory
+    - Agent memory
 
-    * Error handling and retries
+    - Error handling and retries
 
-    * Agent evaluation
+    - Agent evaluation
 
-* Phase 6 – Deployment
+- Phase 6 – Deployment
 
-    * FastAPI
+    - FastAPI
 
-    * Streamlit
+    - Streamlit
 
-    * Docker fundamentals
+    - Docker fundamentals
 
-    * Environment variables
+    - Environment variables
 
-    * Logging and monitoring
+    - Logging and monitoring
 
-    * Cloud deployment
+    - Cloud deployment
 
 ### 2\. Technologies you need to learn
 
 These are the technologies I recommend prioritizing.
 
-| Technology | Purpose                   | Priority  |
-| ---------- | ------------------------- | --------- |
-| Python     | Agent development         | Essential |
-| OpenAI API | LLM integration           | Essential |
-| LangChain  | Agent framework           | High      |
-| LangGraph  | Agent workflows           | Very high |
-| ChromaDB   | Long-term retrieval / RAG | High      |
-| MCP        | External tool integration | High      |
-| FastAPI    | Backend development       | High      |
-| Streamlit  | User interface            | Medium    |
-| Docker     | Deployment                | Medium    |
+| Technology | Purpose | Priority |
+| --- | --- | --- |
+| Python | Agent development | Essential |
+| OpenAI API | LLM integration | Essential |
+| LangChain | Agent framework | High |
+| LangGraph | Agent workflows | Very high |
+| ChromaDB | Long-term retrieval / RAG | High |
+| MCP | External tool integration | High |
+| FastAPI | Backend development | High |
+| Streamlit | User interface | Medium |
+| Docker | Deployment | Medium |
 
 Also explore alternatives such as CrewAI and AutoGen after understanding the fundamentals. Don't try to learn every framework simultaneously.
 
@@ -132,13 +132,13 @@ This is the most important part. Don't just watch tutorials. Build each project 
 
 Project 1: Basic AI Chat Agent
 
-* Connect an LLM API.
+- Connect an LLM API.
 
-* Accept user questions.
+- Accept user questions.
 
-* Maintain conversation history.
+- Maintain conversation history.
 
-* Generate contextual responses.
+- Generate contextual responses.
 
 Beginner
 
@@ -146,13 +146,13 @@ Beginner
 
 Project 2: Web Research Agent
 
-* Search for information.
+- Search for information.
 
-* Read web results.
+- Read web results.
 
-* Summarize information.
+- Summarize information.
 
-* Generate research reports.
+- Generate research reports.
 
 Beginner–Intermediate
 
@@ -160,15 +160,15 @@ Beginner–Intermediate
 
 Project 3: RAG AI Agent
 
-* Upload PDF, DOCX and log files.
+- Upload PDF, DOCX and log files.
 
-* Extract and chunk documents.
+- Extract and chunk documents.
 
-* Store embeddings in ChromaDB.
+- Store embeddings in ChromaDB.
 
-* Retrieve relevant information.
+- Retrieve relevant information.
 
-* Answer questions with citations.
+- Answer questions with citations.
 
 Intermediate
 
@@ -176,15 +176,15 @@ Intermediate
 
 Project 4: Software Bug Analysis Agent
 
-* Upload Bluetooth or device logs.
+- Upload Bluetooth or device logs.
 
-* Identify errors and warnings.
+- Identify errors and warnings.
 
-* Find possible root causes.
+- Find possible root causes.
 
-* Suggest troubleshooting steps.
+- Suggest troubleshooting steps.
 
-* Generate bug reports.
+- Generate bug reports.
 
 Intermediate–Advanced
 
@@ -194,13 +194,13 @@ Project 5: Multi-Agent System
 
 Create separate agents:
 
-* Researcher Agent
+- Researcher Agent
 
-* Developer Agent
+- Developer Agent
 
-* Reviewer Agent
+- Reviewer Agent
 
-* Coordinator Agent
+- Coordinator Agent
 
 Make them collaborate to complete a task.
 
@@ -210,17 +210,17 @@ Advanced
 
 Project 6: Autonomous AI Assistant
 
-* Understand user objectives.
+- Understand user objectives.
 
-* Plan multiple steps.
+- Plan multiple steps.
 
-* Select appropriate tools.
+- Select appropriate tools.
 
-* Execute tasks.
+- Execute tasks.
 
-* Evaluate results.
+- Evaluate results.
 
-* Request human approval for sensitive actions.
+- Request human approval for sensitive actions.
 
 Advanced
 
@@ -228,34 +228,34 @@ Advanced
 
 If you dedicate four hours daily:
 
-| Week   | Learning target                                  |
-| ------ | ------------------------------------------------ |
+| Week | Learning target |
+| --- | --- |
 | Week 1 | Agent fundamentals + LLM APIs + function calling |
-| Week 2 | LangChain + tools + basic agents                 |
-| Week 3 | LangGraph + state + conditional workflows        |
-| Week 4 | RAG agents + memory + MCP                        |
-| Week 5 | Multi-agent systems                              |
-| Week 6 | Build and deploy an end-to-end project           |
+| Week 2 | LangChain + tools + basic agents |
+| Week 3 | LangGraph + state + conditional workflows |
+| Week 4 | RAG agents + memory + MCP |
+| Week 5 | Multi-agent systems |
+| Week 6 | Build and deploy an end-to-end project |
 
 ### 5\. Software to install
 
 For your development environment:
 
-* Python 3.11+
+- Python 3.11+
 
-* VS Code
+- VS Code
 
-* Jupyter Notebook / Google Colab
+- Jupyter Notebook / Google Colab
 
-* Git and GitHub
+- Git and GitHub
 
-* Postman
+- Postman
 
-* Docker Desktop
+- Docker Desktop
 
-* Streamlit
+- Streamlit
 
-* FastAPI
+- FastAPI
 
 You can start developing in Google Colab without installing everything immediately.
 
@@ -263,15 +263,15 @@ You can start developing in Google Colab without installing everything immediate
 
 These are useful learning resources:
 
-* LangChain – [Official documentation](https://python.langchain.com/docs/?utm_source=chatgpt.com)
+- LangChain – [Official documentation](https://python.langchain.com/docs/?utm_source=chatgpt.com)
 
-* LangGraph – [Official documentation](https://docs.langchain.com/oss/python/langgraph/overview?utm_source=chatgpt.com)
+- LangGraph – [Official documentation](https://docs.langchain.com/oss/python/langgraph/overview?utm_source=chatgpt.com)
 
-* CrewAI – [Official documentation](https://docs.crewai.com/?utm_source=chatgpt.com)
+- CrewAI – [Official documentation](https://docs.crewai.com/?utm_source=chatgpt.com)
 
-* Model Context Protocol – [Official documentation](https://modelcontextprotocol.io/?utm_source=chatgpt.com)
+- Model Context Protocol – [Official documentation](https://modelcontextprotocol.io/?utm_source=chatgpt.com)
 
-* OpenAI – [API documentation](https://developers.openai.com/api/docs/?utm_source=chatgpt.com)
+- OpenAI – [API documentation](https://developers.openai.com/api/docs/?utm_source=chatgpt.com)
 
 ### 7\. Let's start learning practically
 
@@ -306,4 +306,3 @@ An AI agent is not simply an LLM answering questions. It can decide which tools 
 My recommendation: Start with Python + OpenAI API + function calling. Then learn LangChain and LangGraph. This gives you a strong foundation for real-world Agentic AI development.
 
 I can teach you this as a practical, step-by-step course, starting with Lesson 1 and writing code for every concept in Google Colab.
-
