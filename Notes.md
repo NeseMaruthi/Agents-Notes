@@ -1,5 +1,5 @@
 ### AI Agents Notes
-
+https://chatgpt.com/share/6b2650e7-9198-83ec-be66-898f43f1280c
 ### 1\. Complete roadmap to learn AI agent development
 
 - Phase 1 – AI Agent Fundamentals
