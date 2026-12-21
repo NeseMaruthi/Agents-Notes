@@ -1,7 +1,7 @@
 ### AI Agents Notes
 https://chatgpt.com/share/6b2650e7-9198-83ec-be66-898f43f1280c
 ### 1\. Complete roadmap to learn AI agent development
-
+Groq API key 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
 - Phase 1 – AI Agent Fundamentals
 
     - What is an AI agent?
