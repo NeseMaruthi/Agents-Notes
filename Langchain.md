@@ -1,7 +1,7 @@
-Most Important and Commonly Used LangChain Methods (Python) Lang chain code for Groq
-------------------------------------------------------------------------------------------------------------------------------
-#1. Chat Models / LLM methods
-```
+### Most Important and Commonly Used LangChain Methods (Python) Lang chain code for Groq
+---
+#### 1. Chat Models / LLM methods
+```python
 import os
 from langchain_groq import ChatGroq
 from dotenv import load_dotenv
@@ -17,4 +17,4 @@ response = llm.invoke("What is LangChain?")
 print(response.content)
 ```
 
-------------------------------------------------------------------------------------------------------------------------------
+---
