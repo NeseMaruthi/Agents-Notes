@@ -275,3 +275,124 @@ An AI agent is not simply an LLM answering questions. It can decide which tools 
 My recommendation: Start with Python + OpenAI API + function calling. Then learn LangChain and LangGraph. This gives you a strong foundation for real-world Agentic AI development.
 
 I can teach you this as a practical, step-by-step course, starting with Lesson 1 and writing code for every concept in Google Colab.
+
+### Langgraph simple code 
+```python
+import os
+from typing import TypedDict, Annotated
+
+from dotenv import load_dotenv
+from langchain_openai import ChatOpenAI
+from langgraph.graph import StateGraph, START, END
+from langgraph.graph.message import add_messages
+
+
+# =====================================
+# 1. LOAD ENVIRONMENT VARIABLES
+# =====================================
+
+load_dotenv()
+
+if not os.getenv("OPENAI_API_KEY"):
+    raise ValueError("OPENAI_API_KEY is missing in .env file")
+
+
+# =====================================
+# 2. INITIALIZE LLM
+# =====================================
+
+llm = ChatOpenAI(
+    model="gpt-4o-mini",
+    temperature=0
+)
+
+
+# =====================================
+# 3. DEFINE GRAPH STATE
+# =====================================
+
+class ChatState(TypedDict):
+    messages: Annotated[list, add_messages]
+
+
+# =====================================
+# 4. CREATE CHATBOT NODE
+# =====================================
+
+def chatbot(state: ChatState):
+
+    response = llm.invoke(state["messages"])
+
+    return {
+        "messages": [response]
+    }
+
+
+# =====================================
+# 5. CREATE LANGGRAPH WORKFLOW
+# =====================================
+
+builder = StateGraph(ChatState)
+
+# Add node
+builder.add_node("chatbot", chatbot)
+
+# Define edges
+builder.add_edge(START, "chatbot")
+builder.add_edge("chatbot", END)
+
+# Compile graph
+graph = builder.compile()
+
+
+# =====================================
+# 6. MAIN APPLICATION
+# =====================================
+
+def main():
+
+    print("\n================================")
+    print("       LANGGRAPH AI CHATBOT")
+    print("================================")
+    print("Type 'exit' to stop.\n")
+
+    conversation = []
+
+    while True:
+
+        user_input = input("You: ")
+
+        if user_input.lower() in ["exit", "quit"]:
+            print("AI: Goodbye!")
+            break
+
+        try:
+
+            # Execute graph
+            result = graph.invoke({
+                "messages": conversation + [
+                    {
+                        "role": "user",
+                        "content": user_input
+                    }
+                ]
+            })
+
+            # Save conversation history
+            conversation = result["messages"]
+
+            # Display response
+            print("\nAI:", conversation[-1].content, "\n")
+
+        except Exception as e:
+
+            print("Error:", str(e))
+
+
+# =====================================
+# 7. RUN APPLICATION
+# =====================================
+
+if __name__ == "__main__":
+    main()
+```
