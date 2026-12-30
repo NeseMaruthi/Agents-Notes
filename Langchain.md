@@ -17,33 +17,34 @@ response = llm.invoke("What is LangChain?")
 print(response.content)
 
 
-from fastapi.testclient import TestClient
+# AI Enterprise Assistant
 
-from app.main import app
+## Project Description
+An enterprise-level AI assistant application.
 
-client = TestClient(app)
+## Technologies
+- Python
+- FastAPI
+- Uvicorn
+- Pytest
 
+## Environment Setup
+python -m venv .venv1
 
-def test_root_endpoint():
-    response = client.get("/")
+## Activate Environment
+.\.venv1\Scripts\Activate.ps1
 
-    assert response.status_code == 200
-    assert response.json()["message"] == "welcome to AI Enterprise Assistant"
-    assert response.json()["status"] == "Application is running"
+## Install Dependencies
+pip install -r requirements.txt
 
+## Run Application
+python -m uvicorn app.main:app --reload
 
-def test_health_endpoint():
-    response = client.get("/health")
+## API Documentation
+http://127.0.0.1:8000/docs
 
-    assert response.status_code == 200
-    assert response.json()["status"] == "healthy"
-
-
-def test_swagger_documentation():
-    response = client.get("/docs")
-
-    assert response.status_code == 200
-
+## Run Tests
+python -m pytest -v
 ```
 
 ---
